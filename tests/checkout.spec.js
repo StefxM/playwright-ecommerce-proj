@@ -1,9 +1,9 @@
 
 const { test, expect } = require('@playwright/test');
 
-const { LoginPage } = require('../pages/LoginPage');
-const { ProductsPage } = require('../pages/ProductsPage');
-const { CheckoutPage } = require('../pages/CheckoutPage');
+const { LoginPage } = require('/workspaces/playwright-ecommerce-proj/Pages/LoginPage.js');
+const { ProductsPage } = require('/workspaces/playwright-ecommerce-proj/Pages/ProductPage.js');
+const { CheckoutPage } = require('/workspaces/playwright-ecommerce-proj/Pages/CheckoutPage.js');
 
 // Prepare a shopping cart before every test
 test.beforeEach(async ({ page }) => {

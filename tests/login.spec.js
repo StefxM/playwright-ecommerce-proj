@@ -1,7 +1,7 @@
 
 const { test, expect } = require('@playwright/test');
-const { LoginPage } = require('../pages/LoginPage');
-const users = require('../test-data/users.json');
+const { LoginPage } = require('/workspaces/playwright-ecommerce-proj/Pages/LoginPage.js');
+const users = require('/workspaces/playwright-ecommerce-proj/test-data/users.json');
 
 test.beforeEach(async ({ page }) => {
     const loginPage = new LoginPage(page);
